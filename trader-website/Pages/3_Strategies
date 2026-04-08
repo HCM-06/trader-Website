@@ -1,0 +1,19 @@
+import streamlit as st
+
+st.title("📈 Trading Strategies")
+
+strategy = st.selectbox(
+    "Choose a Strategy",
+    ["Scalping", "Swing Trading", "Intraday", "Long Term Investing"]
+)
+
+if strategy == "Scalping":
+    st.write("Quick trades for small profits.")
+elif strategy == "Swing Trading":
+    st.write("Hold trades for days/weeks.")
+elif strategy == "Intraday":
+    st.write("Buy & sell within same day.")
+else:
+    st.write("Invest for long-term growth.")
+
+st.warning("Always backtest before using any strategy.")

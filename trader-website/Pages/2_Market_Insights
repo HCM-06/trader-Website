@@ -1,0 +1,17 @@
+import streamlit as st
+import numpy as np
+import matplotlib.pyplot as plt
+
+st.title("📊 Market Insights")
+
+st.markdown("### Sample Market Trend")
+
+data = np.cumsum(np.random.randn(100))
+
+fig, ax = plt.subplots()
+ax.plot(data)
+ax.set_title("Simulated Market Trend")
+
+st.pyplot(fig)
+
+st.success("Markets move in trends. Identify them early!")
